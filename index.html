@@ -607,6 +607,7 @@
     .ai-code .s { color: var(--accent); }
     .ai-code .c { color: var(--dim); }
     .ai-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .ai-two > .ai-code { align-self: stretch; }
 
     body.ai-lock { overflow: hidden; }
 
@@ -1141,135 +1142,178 @@
               </span>
             </div>
             <div class="xp-tree">
-              <details>
-                <summary class="xp-accent"><span class="xp-name">GREX365-LAB</span><span class="xp-note">★ M365 · Entra · Intune · Defender</span></summary>
-                <div class="xp-kids">
-                  <details>
-                    <summary><span class="xp-name">lib</span><span class="xp-note">core</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-file"><span class="xp-ext ps">psm1</span><span class="xp-name">Lab.psm1</span><span class="xp-note">auth cert · Graph REST · verify</span></div>
-                    </div>
-                  </details>
-                  <details>
-                    <summary><span class="xp-name">scripts</span><span class="xp-note">operación por área</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-dir"><span class="xp-name">usuarios · invitados</span><span class="xp-note">identidad · B2B</span></div>
-                      <div class="xp-dir"><span class="xp-name">licencias · bajas</span><span class="xp-note">auditoría · reversión</span></div>
-                      <div class="xp-dir"><span class="xp-name">buzones · correo</span><span class="xp-note">shared · DLs · sendMail</span></div>
-                      <div class="xp-dir"><span class="xp-name">intune · w11</span><span class="xp-note">apps Win32 · compliance</span></div>
-                      <div class="xp-dir"><span class="xp-name">seguridad · sharepoint</span><span class="xp-note">sharing · permisos</span></div>
-                      <div class="xp-dir"><span class="xp-name">diagnostico · setup</span><span class="xp-note">health · audit · app reg</span></div>
-                    </div>
-                  </details>
-                  <details>
-                    <summary><span class="xp-name">jml</span><span class="xp-note">joiner · mover · leaver</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-joiner.ps1</span><span class="xp-note">alta · grupos · TAP</span></div>
-                      <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">offboard-leaver.ps1</span><span class="xp-note">disable · revoke · shared</span></div>
-                      <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">process-list.ps1</span><span class="xp-note">cola SharePoint</span></div>
-                    </div>
-                  </details>
-                  <details>
-                    <summary><span class="xp-name">Cyber</span><span class="xp-note">SOC · Defender XDR</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-dir"><span class="xp-name">defender-xdr-cli</span><span class="xp-ext py">py</span><span class="xp-note">dxdr · incidents · IOCs</span></div>
-                      <div class="xp-dir"><span class="xp-name">kql</span><span class="xp-note">hunting queries</span></div>
-                      <div class="xp-dir"><span class="xp-name">incidentes</span><span class="xp-note">evidencias · timeline</span></div>
-                    </div>
-                  </details>
-                  <div class="xp-dir"><span class="xp-name">intune-autopilot</span><span class="xp-note">ESP · OOBE · USB offline</span></div>
-                  <div class="xp-dir"><span class="xp-name">Infra</span><span class="xp-note">DC · DHCP · DNS · telefonía</span></div>
-                  <div class="xp-dir"><span class="xp-name">Power-Automate</span><span class="xp-note">flujos por API</span></div>
-                  <details>
-                    <summary><span class="xp-name">mcp</span><span class="xp-note">servidores propios</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-dir"><span class="xp-name">eset-protect</span><span class="xp-ext py">py</span><span class="xp-note">ESET PROTECT · plan → execute</span></div>
-                      <div class="xp-dir"><span class="xp-name">lab-ops</span><span class="xp-ext py">py</span><span class="xp-note">operaciones del tenant</span></div>
-                    </div>
-                  </details>
-                  <div class="xp-dir"><span class="xp-name">node-sync</span><span class="xp-note">2 PCs · memoria cifrada</span></div>
-                  <details>
-                    <summary><span class="xp-name">docs</span><span class="xp-note">runbooks</span></summary>
-                    <div class="xp-kids">
-                      <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">CAPACIDADES_ADMIN.md</span><span class="xp-note">capacidad → permiso</span></div>
-                      <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">PERMISOS_APP.md</span><span class="xp-note">scopes reales</span></div>
-                      <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">RUNBOOK_INCIDENTE_SOC.md</span><span class="xp-note">respuesta SOC</span></div>
-                      <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">POLITICA_RENDIMIENTO.md</span><span class="xp-note">tiempos · fiabilidad</span></div>
-                    </div>
-                  </details>
-                  <details>
-                    <summary class="xp-accent"><span class="xp-name">.claude</span><span class="xp-note">capa IA</span></summary>
-                    <div class="xp-kids">
-                      <details>
-                        <summary><span class="xp-name">skills</span><span class="xp-note">8</span></summary>
-                        <div class="xp-kids">
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">consulta-m365</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">triaje-soc</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">kql</span><span class="xp-note">microsoft/skills</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">diff-membresia</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">cola-support</span><span class="xp-note">buzón de soporte</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">informe-html</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">nuevo-script</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">actualizar-entorno</span></div>
-                        </div>
-                      </details>
-                      <details>
-                        <summary><span class="xp-name">agents</span><span class="xp-note">7</span></summary>
-                        <div class="xp-kids">
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">auditor-m365</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">analista-soc</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">ingeniero-deteccion</span><span class="xp-note">KQL · ATT&amp;CK</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-licencias</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-bajas</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-diagnostico</span></div>
-                          <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">revisor-scripts</span></div>
-                        </div>
-                      </details>
-                      <details>
-                        <summary><span class="xp-name">hooks</span><span class="xp-note">guardarraíl</span></summary>
-                        <div class="xp-kids">
-                          <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">guard-destructivo.ps1</span><span class="xp-note">pre-exec · bloquea lo irreversible</span></div>
-                          <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">node-sync.ps1</span><span class="xp-note">pull · memoria · PR</span></div>
-                          <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">test-*.ps1</span><span class="xp-note">bancos de pruebas</span></div>
-                        </div>
-                      </details>
-                    </div>
-                  </details>
-                  <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">CLAUDE.md</span><span class="xp-note">perfil operativo</span></div>
-                </div>
-              </details>
-              <div class="xp-dir"><span class="xp-name">video-artifact</span><span class="xp-note">código → MP4 · GIF</span></div>
-              <div class="xp-dir"><span class="xp-name">doc-artifact</span><span class="xp-note">documentos · diseño</span></div>
-              <div class="xp-dir"><span class="xp-name">REA</span><span class="xp-note">ingeniería inversa · MCP</span></div>
-              <div class="xp-dir"><span class="xp-name">pm</span><span class="xp-note">mercados de predicción</span></div>
-              <details>
-                <summary><span class="xp-name">proyectos</span><span class="xp-note">por sección</span></summary>
-                <div class="xp-kids">
-                  <div class="xp-dir"><span class="xp-name">soporte</span><span class="xp-note">13 · PrintDeploy · PathShrink · RDPDeck</span></div>
-                  <div class="xp-dir"><span class="xp-name">mcp</span><span class="xp-note">7 · iManage Share · Reddit · vídeo</span></div>
-                  <div class="xp-dir"><span class="xp-name">entorno</span><span class="xp-note">8 · terminal · Vorterm · Notion</span></div>
-                  <div class="xp-dir"><span class="xp-name">casa</span><span class="xp-note">6 · domótica · PAST&amp;DOW</span></div>
-                  <div class="xp-dir"><span class="xp-name">estudio</span><span class="xp-note">5 · redes · hacking ético</span></div>
-                </div>
-              </details>
-              <details>
-                <summary><span class="xp-name">scripts/lab</span><span class="xp-note">entorno del agente</span></summary>
-                <div class="xp-kids">
-                  <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Setup-Lab.ps1</span><span class="xp-note">repos hijos · memoria · entorno</span></div>
-                  <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Sync-Lab.ps1</span><span class="xp-note">sincroniza los 2 PCs</span></div>
-                  <div class="xp-file"><span class="xp-ext py">py</span><span class="xp-name">claude-hook.py</span><span class="xp-note">recall BM25 · valida al cerrar</span></div>
-                  <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Memory-Lint.ps1</span><span class="xp-note">grafo de memoria · poda</span></div>
-                  <div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Invoke-Codex.ps1</span><span class="xp-note">delega tareas pesadas</span></div>
-                </div>
-              </details>
-              <details>
-                <summary><span class="xp-name">docs</span><span class="xp-note">entorno · lecciones</span></summary>
-                <div class="xp-kids">
-                  <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">ENTORNO.md</span><span class="xp-note">perfiles · MCP · plugins</span></div>
-                  <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">REPLICAR-EN-OTRO-PC.md</span><span class="xp-note">PC nuevo en un comando</span></div>
-                  <div class="xp-dir"><span class="xp-name">lecciones</span><span class="xp-note">UI · rendimiento · pruebas · publicar</span></div>
-                </div>
-              </details>
+              <details open><summary class="xp-accent"><span class="xp-name">GREX365-LAB</span><span class="xp-note">★ M365 · Entra · Intune · Defender</span></summary>
+<div class="xp-kids">
+<details><summary><span class="xp-name">lib</span><span class="xp-note">core</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">psm1</span><span class="xp-name">Lab.psm1</span><span class="xp-note">auth cert · Graph REST · verify</span></div>
+</div></details>
+<details><summary><span class="xp-name">scripts</span><span class="xp-note">~150 · por área</span></summary>
+<div class="xp-kids">
+<details><summary><span class="xp-name">identidad</span><span class="xp-note">usuarios · grupos · B2B</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-service-account.ps1</span><span class="xp-note">cuentas de servicio</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">set-group-membership.ps1</span><span class="xp-note">altas en grupos</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">rename-synced-user.ps1</span><span class="xp-note">híbrido AD → Entra</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">New-GuestForSharing.ps1</span><span class="xp-note">invitados B2B</span></div>
+</div></details>
+<details><summary><span class="xp-name">licencias</span><span class="xp-note">9 · auditoría</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">list-licensed-inactive.ps1</span><span class="xp-note">sin login · coste</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">revoke-shared-licenses.ps1</span><span class="xp-note">shared sin licencia</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">build-licenses-xlsx.ps1</span><span class="xp-note">informe Excel</span></div>
+</div></details>
+<details><summary><span class="xp-name">bajas</span><span class="xp-note">15 · offboarding</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">offboard-users.ps1</span><span class="xp-note">disable · revoke · shared</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">convert-shared-delicense.ps1</span><span class="xp-note">buzón a shared</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">export-onedrive-local.ps1</span><span class="xp-note">custodia OneDrive</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">restore-user-license.ps1</span><span class="xp-note">reversión</span></div>
+</div></details>
+<details><summary><span class="xp-name">buzones</span><span class="xp-note">17 · EXO</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-shared-mailbox.ps1</span><span class="xp-note">shared · permisos</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-dynamic-mirror-list.ps1</span><span class="xp-note">DL dinámicas</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">set-mailbox-delegation.ps1</span><span class="xp-note">delegación</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">report-mailbox-activity.ps1</span><span class="xp-note">actividad HTML</span></div>
+</div></details>
+<details><summary><span class="xp-name">correo</span><span class="xp-note">16 · cola de soporte</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">get-support-queue.ps1</span><span class="xp-note">triaje del buzón</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-reply-draft.ps1</span><span class="xp-note">borradores con estilo</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">process-spam-block-requests.ps1</span><span class="xp-note">bloqueos · allow</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">send-mail-as.ps1</span><span class="xp-note">sendMail app-only</span></div>
+</div></details>
+<details><summary><span class="xp-name">intune</span><span class="xp-note">17 · endpoint</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">New-IntunePoliciesFromGpo.ps1</span><span class="xp-note">GPO → Intune</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">New-IntuneEspProfile.ps1</span><span class="xp-note">ESP · Autopilot</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Set-IntuneAppAssignment.ps1</span><span class="xp-note">apps Win32</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-IntuneDeviceLogs.ps1</span><span class="xp-note">diagnóstico remoto</span></div>
+</div></details>
+<details><summary><span class="xp-name">sharepoint</span><span class="xp-note">10 · OneDrive</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">New-SharedSite.ps1</span><span class="xp-note">sitios · listas</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Grant-FileAccess.ps1</span><span class="xp-note">permisos</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Test-OneDriveLongPaths.ps1</span><span class="xp-note">rutas largas</span></div>
+</div></details>
+<details><summary><span class="xp-name">diagnostico</span><span class="xp-note">26 · auditoría</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">search-audit.ps1</span><span class="xp-note">Purview audit log</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">who-created-user.ps1</span><span class="xp-note">trazabilidad</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">reconcile-device-inventory.ps1</span><span class="xp-note">Intune · ESET · AD</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-BitlockerRecoveryKey.ps1</span><span class="xp-note">recuperación</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">audit-lab.ps1</span><span class="xp-note">calidad del repo</span></div>
+</div></details>
+<details><summary><span class="xp-name">setup</span><span class="xp-note">25 · app registration</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">setup-exo-app-only.ps1</span><span class="xp-note">auth por certificado</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">audit-app-permissions.ps1</span><span class="xp-note">scopes reales</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">grant-*-to-app.ps1</span><span class="xp-note">mínimo privilegio</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">revoke-app-permissions.ps1</span><span class="xp-note">retirada</span></div>
+</div></details>
+<details><summary><span class="xp-name">migracion</span><span class="xp-note">4 · AD → nube</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">inventario-dominio-origen.ps1</span><span class="xp-note">inventario</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Test-PreparacionNube.ps1</span><span class="xp-note">readiness</span></div>
+</div></details>
+</div></details>
+<details><summary><span class="xp-name">jml</span><span class="xp-note">joiner · mover · leaver</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-joiner.ps1</span><span class="xp-note">alta · grupos · TAP</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">new-hybrid-joiner.ps1</span><span class="xp-note">alta híbrida AD</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">offboard-leaver.ps1</span><span class="xp-note">disable · revoke · shared</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">process-list.ps1</span><span class="xp-note">cola SharePoint</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Send-WelcomeMail.ps1</span><span class="xp-note">bienvenida</span></div>
+</div></details>
+<details><summary><span class="xp-name">Cyber</span><span class="xp-note">SOC · Defender XDR</span></summary>
+<div class="xp-kids">
+<div class="xp-dir"><span class="xp-name">defender-xdr-cli</span><span class="xp-ext py">py</span><span class="xp-note">dxdr · incidents · IOCs</span></div>
+<div class="xp-dir"><span class="xp-name">kql</span><span class="xp-note">hunting queries</span></div>
+<div class="xp-dir"><span class="xp-name">incidentes</span><span class="xp-note">evidencias · timeline</span></div>
+</div></details>
+<div class="xp-dir"><span class="xp-name">intune-autopilot</span><span class="xp-note">ESP · OOBE · USB offline</span></div>
+<details><summary><span class="xp-name">Infra</span><span class="xp-note">red de la oficina</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-InfraInventory.ps1</span><span class="xp-note">inventario de red</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-FortiDhcp.ps1</span><span class="xp-note">FortiGate · DHCP</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Set-DhcpFase1.ps1</span><span class="xp-note">reorganización DHCP</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-TelefonosCD1.ps1</span><span class="xp-note">telefonía IP</span></div>
+</div></details>
+<details><summary><span class="xp-name">Power-Automate</span><span class="xp-note">flujos por API</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Get-FlowInventory.ps1</span><span class="xp-note">inventario</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Export-FlowDefinition.ps1</span><span class="xp-note">definiciones JSON</span></div>
+</div></details>
+<details><summary><span class="xp-name">mcp</span><span class="xp-note">servidores propios</span></summary>
+<div class="xp-kids">
+<div class="xp-dir"><span class="xp-name">eset-protect</span><span class="xp-ext py">py</span><span class="xp-note">ESET PROTECT · plan → execute</span></div>
+<div class="xp-dir"><span class="xp-name">lab-ops</span><span class="xp-ext py">py</span><span class="xp-note">operaciones del tenant</span></div>
+</div></details>
+<div class="xp-dir"><span class="xp-name">node-sync</span><span class="xp-note">2 PCs · memoria cifrada</span></div>
+<details><summary><span class="xp-name">docs</span><span class="xp-note">runbooks</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">CAPACIDADES_ADMIN.md</span><span class="xp-note">capacidad → permiso</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">PERMISOS_APP.md</span><span class="xp-note">scopes reales</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">RUNBOOK_INCIDENTE_SOC.md</span><span class="xp-note">respuesta SOC</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">POLITICA_RENDIMIENTO.md</span><span class="xp-note">tiempos · fiabilidad</span></div>
+</div></details>
+<details><summary class="xp-accent"><span class="xp-name">.claude</span><span class="xp-note">capa IA</span></summary>
+<div class="xp-kids">
+<details><summary><span class="xp-name">skills</span><span class="xp-note">8</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">consulta-m365</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">triaje-soc</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">kql</span><span class="xp-note">microsoft/skills</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">diff-membresia</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">cola-support</span><span class="xp-note">buzón de soporte</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">informe-html</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">nuevo-script</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">actualizar-entorno</span></div>
+</div></details>
+<details><summary><span class="xp-name">agents</span><span class="xp-note">7</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">auditor-m365</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">analista-soc</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">ingeniero-deteccion</span><span class="xp-note">KQL · ATT&amp;CK</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-licencias</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-bajas</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">m365-diagnostico</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">revisor-scripts</span></div>
+</div></details>
+<details><summary><span class="xp-name">hooks</span><span class="xp-note">guardarraíl</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">guard-destructivo.ps1</span><span class="xp-note">pre-exec · bloquea lo irreversible</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">node-sync.ps1</span><span class="xp-note">pull · memoria · PR</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">test-*.ps1</span><span class="xp-note">bancos de pruebas</span></div>
+</div></details>
+</div></details>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">CLAUDE.md</span><span class="xp-note">perfil operativo</span></div>
+</div></details>
+              <details><summary><span class="xp-name">proyectos</span><span class="xp-note">herramientas de soporte</span></summary>
+<div class="xp-kids">
+<div class="xp-dir"><span class="xp-name">printdeploy</span><span class="xp-note">impresoras por GUI · WPF</span></div>
+<div class="xp-dir"><span class="xp-name">nodedeploy</span><span class="xp-note">puesto nuevo en un paso</span></div>
+<div class="xp-dir"><span class="xp-name">imanage-deploy</span><span class="xp-note">despliegue iManage por KSC</span></div>
+<div class="xp-dir"><span class="xp-name">pathshrink</span><span class="xp-note">rutas largas OneDrive</span></div>
+<div class="xp-dir"><span class="xp-name">rdpdeck</span><span class="xp-note">gestor de conexiones RDP</span></div>
+<div class="xp-dir"><span class="xp-name">ledes-converter</span><span class="xp-note">facturación legal LEDES</span></div>
+<div class="xp-dir"><span class="xp-name">mcp/imanage</span><span class="xp-note">MCP iManage Share · VDR</span></div>
+</div></details>
+              <details><summary><span class="xp-name">scripts/lab</span><span class="xp-note">entorno del agente</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Setup-Lab.ps1</span><span class="xp-note">repos hijos · memoria · entorno</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Sync-Lab.ps1</span><span class="xp-note">sincroniza los 2 PCs</span></div>
+<div class="xp-file"><span class="xp-ext py">py</span><span class="xp-name">claude-hook.py</span><span class="xp-note">recall BM25 · valida al cerrar</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Memory-Lint.ps1</span><span class="xp-note">grafo de memoria · poda</span></div>
+<div class="xp-file"><span class="xp-ext ps">ps1</span><span class="xp-name">Invoke-Codex.ps1</span><span class="xp-note">delega tareas pesadas</span></div>
+</div></details>
+              <details><summary><span class="xp-name">docs</span><span class="xp-note">entorno · lecciones</span></summary>
+<div class="xp-kids">
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">ENTORNO.md</span><span class="xp-note">perfiles · MCP · plugins</span></div>
+<div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">REPLICAR-EN-OTRO-PC.md</span><span class="xp-note">PC nuevo en un comando</span></div>
+<div class="xp-dir"><span class="xp-name">lecciones</span><span class="xp-note">UI · rendimiento · pruebas · publicar</span></div>
+</div></details>
               <div class="xp-dir xp-ignored"><span class="xp-name">privado · binarios · _archivo</span><span class="xp-note">untracked</span></div>
               <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">CLAUDE.md</span><span class="xp-note">reglas comunes · router</span></div>
               <div class="xp-file"><span class="xp-ext md">md</span><span class="xp-name">README.md</span><span class="xp-note">dónde va cada cosa</span></div>
@@ -1293,7 +1337,17 @@
 
 <span class="s">PS&gt;</span> <span class="k">agent</span> "VDR para enviar documentación a X"
   <span class="c">→ MCP iManage · dry-run + plan_id</span>
-  <span class="c">→ crea · invita · verifica</span></pre>
+  <span class="c">→ crea · invita · verifica</span>
+
+<span class="s">PS&gt;</span> <span class="k">agent</span> "equipos sin Intune ni antivirus"
+  <span class="c">→ Graph · ESET PROTECT · AD</span>
+  <span class="c">→ cruce de inventarios · huecos</span>
+  <span class="c">→ informe en exports/</span>
+
+<span class="s">PS&gt;</span> <span class="k">agent</span> "alta de usuario nuevo"
+  <span class="c">→ jml · cuenta · grupos · licencia</span>
+  <span class="c">→ TAP · correo de bienvenida</span>
+  <span class="c">→ verify + transcript</span></pre>
         </div>
 
         <div class="ai-label" style="margin-top:34px"><i>05</i> Workflow</div>
